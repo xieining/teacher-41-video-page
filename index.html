@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-content">
+        <div class="video-container">
+            <video autoplay muted loop playsinline id="main-video">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-minimalist-abstract-animation-of-white-shapes-4849-large.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div id="subscription-overlay" class="overlay hidden">
+                <div class="overlay-content">
+                    <h3>Enjoying the content?</h3>
+                    <p>Subscribe to watch the full video.</p>
+                    <button onclick="scrollToSubscribe()" class="btn-primary">Subscribe Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="description">
+            <p class="fade-in-text">This is the English video carefully designed by Teacher 41</p>
+        </div>
+    </div>
+
+    <section id="subscribe-section" class="subscribe-area">
+        <div class="subscribe-container">
+            <h2>Join the Community</h2>
+            <p>Subscribe to get full access to more videos designed by Teacher 41.</p>
+            <form id="subscribe-form" class="subscribe-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn-submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
